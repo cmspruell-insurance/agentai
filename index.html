@@ -27,6 +27,13 @@
   a{color:var(--gold2)}
   img{max-width:100%}
 
+  /* ---------- founding banner ---------- */
+  .founding-banner{
+    background:linear-gradient(90deg,var(--gold2),var(--gold) 55%,var(--gold-deep));
+    color:#221A05;text-align:center;font-size:16.5px;font-weight:800;
+    letter-spacing:.3px;padding:11px 16px;
+  }
+
   /* ---------- header ---------- */
   header{padding:20px 0 6px}
   .brand{display:flex;align-items:center;gap:12px}
@@ -127,6 +134,7 @@
   .tier .for{font-size:15.5px;color:var(--muted);margin:6px 0 16px;min-height:44px}
   .price{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}
   .price .amt{font-size:52px;font-weight:900;color:var(--gold);line-height:1}
+  .price .was{font-size:29px;font-weight:800;color:var(--muted);text-decoration:line-through;text-decoration-thickness:3px}
   .price .per{font-size:17px;color:var(--muted);font-weight:700}
   .price-note{font-size:15px;color:var(--muted);margin-bottom:20px}
   .tier ul{list-style:none;margin:0 0 26px;display:grid;gap:11px;flex:1}
@@ -258,6 +266,7 @@
 
 <!-- ======================= MAIN SALES PAGE ======================= -->
 <div id="main">
+  <div class="founding-banner">⭐ Founding Price — Full Engine $297 through Sunday, December 13</div>
   <div class="wrap">
     <header>
       <div class="brand">
@@ -376,8 +385,8 @@
           <div class="badge">⭐ Recommended</div>
           <h3>FULL ENGINE</h3>
           <p class="for">The complete content + follow-up system, built for you and walked through live.</p>
-          <div class="price"><span class="amt">$397</span><span class="per">one-time</span></div>
-          <p class="price-note">Everything in Starter, plus the engine.</p>
+          <div class="price"><span class="was">$397</span><span class="amt">$297</span><span class="per">one-time</span></div>
+          <p class="price-note">Founding price through Dec 13 — everything in Starter, plus the engine.</p>
           <ul>
             <li><strong>Everything in Starter Setup</strong></li>
             <li>Built-for-you 30-day content calendar</li>
@@ -386,7 +395,7 @@
             <li>Live 30-min walkthrough call with your setup's builder</li>
             <li>One-page quick-start guide</li>
           </ul>
-          <a class="btn btn-gold" href="https://buy.stripe.com/7sY7sNdggbsxfVE4brdnW3z">Get the Full Engine</a>
+          <a class="btn btn-gold" href="https://buy.stripe.com/bJe7sNb88bsx10KdM1dnW3B">Get the Full Engine</a>
         </div>
 
         <div class="tier">
@@ -501,7 +510,7 @@
   var bought = (params.get('bought') || '').toLowerCase();
   var tiers = {
     starter: 'Starter Setup — $197',
-    engine:  'Full Engine — $397',
+    engine:  'Full Engine',
     managed: 'Engine + Managed — $397 + $99/mo'
   };
   if (tiers.hasOwnProperty(bought)) {
