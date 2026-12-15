@@ -5,15 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI GoldTouch Studio — AI Setup for Insurance Agents</title>
 <meta name="description" content="A done-for-you AI setup for insurance agents: your assistant configured in your voice, 30 ready-to-post captions, follow-up templates, and a content calendar. Built by an agent who runs it every day.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
 <meta property="og:title" content="AI GoldTouch Studio — AI Setup for Insurance Agents">
 <meta property="og:description" content="Done-for-you AI setup for insurance agents: custom instructions in your voice, ready-to-post captions, follow-up templates, and a 30-day content calendar.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://ai.goldtouchstudio.com/">
+<meta property="og:url" content="https://ai.goldtouchstudio.com/">
+<meta property="og:image" content="https://ai.goldtouchstudio.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI GoldTouch Studio — AI Setup for Insurance Agents">
+<meta name="twitter:description" content="Done-for-you AI setup for insurance agents: custom instructions in your voice, ready-to-post captions, follow-up templates, and a 30-day content calendar.">
+<meta name="twitter:image" content="https://ai.goldtouchstudio.com/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"AI GoldTouch Studio","description":"Done-for-you AI setup for insurance agents and phone sales agents: AI assistant configuration, captions, content calendars and follow-up templates, in your voice.","url":"https://ai.goldtouchstudio.com/","email":"cmspruell.insurance@gmail.com","slogan":"You make the calls. We do the rest.","areaServed":"US","makesOffer":[{"@type":"Offer","name":"Starter Setup","price":"197","priceCurrency":"USD"},{"@type":"Offer","name":"Full Engine","price":"397","priceCurrency":"USD"},{"@type":"Offer","name":"Engine + Managed","price":"397","priceCurrency":"USD","description":"$397 setup plus $99/month managed refresh, cancel anytime."}]}
+</script>
 <style>
   :root{
     --navy:#110E2C; --navy2:#1E1B4B; --panel:#26225C; --panel2:#322C6E;
     --gold:#A78BFA; --gold2:#C4B5FD; --gold-deep:#8B5CF6;
-    --cream:#F8F7FF; --ink:#EDEBFF; --muted:#B2ACD6; --line:rgba(167,139,250,.28);
+    --cream:#F8F7FF; --ink:#EDEBFF; --muted:#CFC9EC; --line:rgba(167,139,250,.18);
     --radius:20px;
   }
   *{margin:0;padding:0;box-sizing:border-box}
@@ -31,11 +42,10 @@
   header{padding:20px 0 6px}
   .brand{display:flex;align-items:center;gap:12px}
   .brand .mark{
-    width:46px;height:46px;border-radius:14px;flex:0 0 auto;
-    background:linear-gradient(145deg,var(--gold2),var(--gold-deep));
-    display:flex;align-items:center;justify-content:center;font-size:24px;
-    box-shadow:0 6px 18px rgba(139,92,246,.35);
+    width:46px;height:46px;border-radius:14px;flex:0 0 auto;overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,.35);
   }
+  .brand .mark img{width:100%;height:100%;display:block}
   .brand .name{font-size:22px;font-weight:800;letter-spacing:.2px;color:var(--cream)}
   .brand .name span{color:var(--gold)}
   .brand .tag{font-size:13.5px;color:var(--muted);font-weight:600;letter-spacing:.4px;text-transform:uppercase}
@@ -44,7 +54,7 @@
   .hero{
     margin-top:18px;border-radius:28px;padding:46px 30px 40px;text-align:center;
     background:
-      radial-gradient(700px 320px at 50% -80px, rgba(167,139,250,.22), transparent 65%),
+      radial-gradient(700px 320px at 50% -80px, rgba(167,139,250,.10), transparent 65%),
       linear-gradient(160deg,var(--panel2),var(--navy2) 60%,var(--navy));
     border:1px solid var(--line);
   }
@@ -69,7 +79,7 @@
   .btn:active{transform:scale(.98)}
   .btn-gold{
     background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,var(--gold-deep));
-    color:#1E1B4B;box-shadow:0 10px 26px rgba(139,92,246,.35);
+    color:#1E1B4B;box-shadow:0 8px 20px rgba(0,0,0,.35);
   }
   .btn-ghost{background:transparent;color:var(--gold2);border:2px solid var(--line)}
   .hero .micro{margin-top:16px;font-size:15px;color:var(--muted)}
@@ -115,18 +125,18 @@
   }
   .tier.featured{
     background:linear-gradient(170deg,var(--panel2),var(--panel));
-    border:2px solid var(--gold);box-shadow:0 18px 44px rgba(0,0,0,.45),0 0 0 4px rgba(167,139,250,.12);
+    border:2px solid var(--gold);box-shadow:0 18px 44px rgba(0,0,0,.45);
   }
   .tier .badge{
     position:absolute;top:-15px;left:50%;transform:translateX(-50%);white-space:nowrap;
     background:linear-gradient(90deg,var(--gold2),var(--gold));color:#1E1B4B;
     font-size:13.5px;font-weight:900;letter-spacing:1.2px;text-transform:uppercase;
-    padding:7px 16px;border-radius:999px;box-shadow:0 8px 20px rgba(167,139,250,.4);
+    padding:7px 16px;border-radius:999px;box-shadow:0 6px 14px rgba(0,0,0,.35);
   }
   .tier h3{font-size:22px;font-weight:900;color:var(--cream);letter-spacing:.2px}
   .tier .for{font-size:15.5px;color:var(--muted);margin:6px 0 16px;min-height:44px}
   .price{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}
-  .price .amt{font-size:52px;font-weight:900;color:var(--gold);line-height:1}
+  .price .amt{font-size:52px;font-weight:900;color:var(--cream);line-height:1}
   .price .per{font-size:17px;color:var(--muted);font-weight:700}
   .price-note{font-size:15px;color:var(--muted);margin-bottom:20px}
   .tier ul{list-style:none;margin:0 0 26px;display:grid;gap:11px;flex:1}
@@ -201,7 +211,7 @@
   <div class="wrap">
     <header>
       <div class="brand">
-        <div class="mark">🤖</div>
+        <div class="mark"><img src="favicon.png" alt="AI GoldTouch Studio logo"></div>
         <div>
           <div class="name">AI GoldTouch <span>Studio</span></div>
           <div class="tag">AI GoldTouch Studio</div>
@@ -215,7 +225,7 @@
       <p class="lede">You bought <strong id="tierName" style="color:var(--gold2)">AI GoldTouch Studio</strong>. One quick step gets your build moving: answer the short intake below. Your 5-business-day delivery clock starts the moment your answers land.</p>
       <p class="sub">Tap the button and a pre-filled email opens with every question in it — just type your answers in and hit send. Nothing else to fill out, no forms, no portals.</p>
       <a class="btn btn-gold" id="intakeBtn" href="#">✉️ Send my intake answers</a>
-      <p class="micro">The button opens your email app, addressed and ready. If it doesn't open, just email your answers to <a href="mailto:cmspruell007@yahoo.com">cmspruell007@yahoo.com</a>.</p>
+      <p class="micro">The button opens your email app, addressed and ready. If it doesn't open, just email your answers to <a href="mailto:cmspruell.insurance@gmail.com">cmspruell.insurance@gmail.com</a>.</p>
     </div>
 
     <div class="intake">
@@ -261,7 +271,7 @@
   <div class="wrap">
     <header>
       <div class="brand">
-        <div class="mark">🤖</div>
+        <div class="mark"><img src="favicon.png" alt="AI GoldTouch Studio logo"></div>
         <div>
           <div class="name">AI GoldTouch <span>Studio</span></div>
           <div class="tag">AI GoldTouch Studio</div>
@@ -351,7 +361,7 @@
 
     <section id="pricing">
       <h2>Pick your <em>setup</em></h2>
-      <p class="section-sub">One-time prices. No contracts on the setups — the Managed monthly is cancel-anytime.</p>
+      <p class="section-sub">The setups are one-time. Managed is the only monthly — and it's cancel-anytime.</p>
       <div class="tiers">
 
         <div class="tier">
@@ -365,9 +375,7 @@
             <li>30 ready-to-post caption templates</li>
             <li>Review-ask kit (ask + thank-you texts)</li>
             <li>One-page quick-start guide</li>
-            <li class="dim">30-day content calendar — Full Engine</li>
-            <li class="dim">Follow-up template set — Full Engine</li>
-            <li class="dim">Live walkthrough call — Full Engine</li>
+            <li>Delivered within 5 business days of your intake</li>
           </ul>
           <a class="btn btn-ghost" href="https://buy.stripe.com/eVqdRbdggaot4cWbDTdnW3y">Get Starter Setup</a>
         </div>
@@ -392,14 +400,15 @@
         <div class="tier">
           <h3>ENGINE + MANAGED</h3>
           <p class="for">The Full Engine, refreshed every month so your content never goes stale.</p>
-          <div class="price"><span class="amt">$397</span><span class="per">+ $99/mo</span></div>
-          <p class="price-note">Setup today, fresh fuel monthly. Cancel anytime.</p>
+          <div class="price"><span class="amt">$397</span><span class="per">today</span></div>
+          <p class="price-note">Then $99/mo for the monthly refresh below. Cancel anytime.</p>
           <ul>
-            <li><strong>Everything in Full Engine</strong></li>
-            <li>30 new captions every month</li>
-            <li>A new 30-day calendar every month</li>
-            <li>Template tweaks as seasons and angles change</li>
-            <li>Keep everything already delivered if you cancel</li>
+            <li><strong>Everything in Full Engine</strong> — calendar, follow-ups, walkthrough, all of it</li>
+            <li>30 <strong>new</strong> captions every month — never repeat a post</li>
+            <li>A fresh 30-day calendar every month</li>
+            <li>Seasonal template refreshes — holidays, enrollment periods, new angles</li>
+            <li>New follow-up templates as they're developed</li>
+            <li>Cancel anytime — everything already delivered stays yours</li>
           </ul>
           <a class="btn btn-ghost" href="https://buy.stripe.com/14A00lekk0NT7p80ZfdnW3A">Get Engine + Managed</a>
         </div>
@@ -489,7 +498,7 @@
     <footer>
       <div class="fname">AI GoldTouch <span>Studio</span></div>
       <p>AI GoldTouch Studio — AI setup for insurance agents.</p>
-      <p>Questions? <a href="mailto:cmspruell007@yahoo.com">Email us</a> — a real person reads every message.</p>
+      <p>Questions? <a href="mailto:cmspruell.insurance@gmail.com">Email us</a> — a real person reads every message.</p>
       <p style="margin-top:14px;font-size:13.5px">AI GoldTouch Studio is a configuration, templates, and training service. It is not software and not a lead service. No income or sales results are promised or implied.</p>
     </footer>
   </div>
@@ -526,7 +535,7 @@
       '',
       'Thanks!'
     ].join('\n');
-    var href = 'mailto:cmspruell007@yahoo.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    var href = 'mailto:cmspruell.insurance@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     document.getElementById('intakeBtn').setAttribute('href', href);
     document.getElementById('intakeBtn2').setAttribute('href', href);
     window.scrollTo(0, 0);
